@@ -1,6 +1,6 @@
 # Contributing to discovery-forge
 
-Bug reports and PRs are welcome. For anything substantive, open an
+Bug reports are welcome. Only repository collaborators can open pull requests. For anything substantive, open an
 [issue](https://github.com/wandb/discovery-forge/issues) first.
 
 ## Setup
